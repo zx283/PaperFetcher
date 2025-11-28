@@ -1,0 +1,11 @@
+# Paper Fetching Pipeline - Python Dependencies
+# Python version: 3.7+
+
+# Note: The core pipeline works with Python standard library only.
+# However, these packages enhance functionality and user experience:
+
+# HTTP requests (better than urllib, handles retries and timeouts)
+requests>=2.28.0
+
+# Progress bars for long-running fetches
+tqdm>=4.65.0
